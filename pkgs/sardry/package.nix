@@ -84,8 +84,10 @@ stdenv.mkDerivation {
     zlib
   ];
 
-  # 同梱ライブラリ（libwebrtc など）が dlopen するもの。全 ELF の RUNPATH に足す
+  # dlopen されるもの。全 ELF の RUNPATH に足す
+  # 同梱 lib/ も必要（autoPatchelf が $ORIGIN を消すため、vodozemac や sqlite3 が見つからなくなる）
   appendRunpaths = [
+    "${placeholder "out"}/lib/sardry-nightly/lib"
     (lib.makeLibraryPath [
       alsa-lib
       libglvnd
