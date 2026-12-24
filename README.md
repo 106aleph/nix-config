@@ -21,6 +21,11 @@
 │   ├── editor.nix
 │   ├── tailscale.nix
 │   └── mic-relay.nix
+├── pkgs/                     # 自前パッケージ
+│   └── sardry/
+│       ├── package.nix
+│       ├── source.json
+│       └── update.sh
 └── home/                     # home-manager
     ├── default.nix
     ├── git.nix
