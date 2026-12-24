@@ -2,12 +2,12 @@
   description = "aleph's NixOS (ThinkPad X13)";
 
   inputs = {
-    nixpkgs.url = "github:NixOS/nixpkgs/nixos-26.05";
+    nixpkgs.url = "github:NixOS/nixpkgs/nixos-26.11";
     nixos-hardware.url = "github:NixOS/nixos-hardware/master";
     noctalia.url = "github:noctalia-dev/noctalia";
     mic-relay.url = "github:106aleph/mic-relay";
     home-manager = {
-      url = "github:nix-community/home-manager/release-26.05";
+      url = "github:nix-community/home-manager/release-26.11";
       inputs.nixpkgs.follows = "nixpkgs";
     };
   };
